@@ -204,6 +204,6 @@ Manufacturing_Production_and_Quality_Analytics/
 
 ## Author
 
-- Hema Bonagiri
-- Aspiring Data Analyst | Data Engineering Enthusiast
+Hema Bonagiri
+
 
